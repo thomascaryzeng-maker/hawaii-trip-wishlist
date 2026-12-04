@@ -1,0 +1,23 @@
+{
+  "id": "/hawaii-trip-wishlist/guest-atlas",
+  "name": "夏威夷 · 访客行程草稿",
+  "short_name": "夏威夷访客",
+  "lang": "zh-CN",
+  "start_url": "/hawaii-trip-wishlist/",
+  "scope": "/hawaii-trip-wishlist/",
+  "display": "standalone",
+  "background_color": "#faf9f5",
+  "theme_color": "#124d55",
+  "icons": [
+    {
+      "src": "/hawaii-trip-wishlist/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/hawaii-trip-wishlist/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
