@@ -1,7 +1,7 @@
 // Only this itinerary is cached. Never cache map tiles or other trips.
 const root = new URL(self.registration.scope);
 const prefix = 'hawaii-feb27-' + root.pathname + '-';
-const version = 'e702a36bb108';
+const version = '08ce3a176eaa';
 const key = prefix + version;
 self.addEventListener('install', e => e.waitUntil((async () => {
   const doc = await fetch(new URL('index.html', root), { cache:'reload' });
